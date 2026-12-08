@@ -1,0 +1,2 @@
+# live claims fixture
+symbol:src/lib.rs::caller CALLS symbol:src/lib.rs::helper

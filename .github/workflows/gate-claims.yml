@@ -1,0 +1,15 @@
+name: gate-claims-live
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  claims:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: ilPez00/physis-gate@v0.3.0
+        with:
+          claims-file: claims.txt
